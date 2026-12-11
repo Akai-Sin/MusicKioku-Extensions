@@ -1,0 +1,19 @@
+{
+  "name": "MusicKioku Extensions",
+  "extensions": [
+    {
+      "id": "musickioku.personal.flac",
+      "name": "Personal FLAC Catalog",
+      "version": "0.1.0",
+      "author": "MusicKioku Extensions",
+      "description": "Experimental adapter for a user-authorized HTTPS FLAC catalog. Requires configuration.",
+      "provides": [
+        "audio.source"
+      ],
+      "files": {
+        "manifest.json": "https://raw.githubusercontent.com/Akai-Sin/MusicKioku-Extensions/main/extensions/musickioku.personal.flac/manifest.json",
+        "main.js": "https://raw.githubusercontent.com/Akai-Sin/MusicKioku-Extensions/main/extensions/musickioku.personal.flac/main.js"
+      }
+    }
+  ]
+}
